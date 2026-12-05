@@ -1,12 +1,26 @@
 #include <iostream>
-#include <clocale>
 using namespace std;
 
-int main()
-{
-    setlocale(LC_ALL, ".65001");
-    
-int a[] = {6,2,4,-10,1}
-for ( int i = 0; i<k)
+struct Student {
+    int age;
+    Student* next;
+};
+
+int main() {
+    Student* first = new Student;
+    Student* second = new Student;
+
+    first->age = 18;
+    first->next = second;
+
+    second->age = 20;
+    second->next = NULL;
+
+    cout << first->age << endl;
+    cout << first->next->age << endl;
+
+    delete second;
+    delete first;
+
     return 0;
 }
