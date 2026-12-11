@@ -3,7 +3,7 @@
 using namespace std;
 
 int main() {
-    setlocale(LC_ALL, "Russian");
+    setlocale(LC_ALL, ".65001");
     int n;
     cout << "Введите размер массива: ";
     cin >> n;
